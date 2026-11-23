@@ -94,7 +94,7 @@ export default async function ListingDetail({ params }) {
         title={item.title}
       />
 
-      <div style={{ display: 'grid', gridTemplateColumns: '1.15fr 1fr', gap: 30 }}>
+      <div style={{ display: 'grid', gridTemplateColumns: '1.15fr 1fr', gap: 30 ,gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))'}}>
         <div>
           <ProductGallery images={images} title={item.title} />
 
