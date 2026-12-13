@@ -4,7 +4,7 @@ export default function RelatedListings({ title, items = [], href }) {
   if (!items.length) return null;
 
   return (
-    <section className="section">
+    <section className="section" style={{ marginBottom: 16 }}>
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
         <h2>{title}</h2>
         {href && <Link href={href} className="btn btn-outline" style={{ padding: '6px 14px' }}>
