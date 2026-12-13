@@ -24,9 +24,9 @@ export default function RelatedListings({ title, items = [], href }) {
               <div className="meta">
                 {it.country || '—'} · <b style={{ color: '#374151' }}>{it.condition_type}</b>
               </div>
-              <div className="price">
+              {/* <div className="price">
                 {it.currency} {Number(it.price || 0).toLocaleString()}
-              </div>
+              </div> */}
             </div>
           </Link>
         ))}
