@@ -23,7 +23,7 @@ const PLANS = [
   },
   {
     name: 'Featured',
-    price: '$0.1',
+    price: '$49',
     period: '/listing/month',
     features: [
       'Keep your 1 free listing',
