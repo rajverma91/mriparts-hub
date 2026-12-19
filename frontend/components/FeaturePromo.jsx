@@ -80,12 +80,12 @@ export default function FeaturePromo({ listingId }) {
             className="btn feature-btn" 
             onClick={() => setShowPayPal(true)}
           >
-            Feature for $49 →
+            Feature for $0.1 →
           </button>
         ) : (
           <div style={{ background: '#fff', padding: 16, borderRadius: 8, minWidth: 260, boxShadow: '0 4px 12px rgba(0,0,0,0.1)' }}>
             <p style={{ fontSize: 13, fontWeight: 600, marginBottom: 10, textAlign: 'center' }}>
-              Pay $49 with PayPal
+              Pay $0.1 with PayPal
             </p>
             <PayPalCheckout 
               amount={49.00} 

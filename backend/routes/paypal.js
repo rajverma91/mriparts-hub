@@ -10,7 +10,7 @@ const router = express.Router();
 // ---------------------------------------------------------------------------
 const PRICES = {
   pro: { amount: '199.00', currency: 'USD', description: 'MRI Parts Hub Pro Subscription (30 days)' },
-  feature: { amount: '49.00', currency: 'USD', description: 'Feature Listing (30 days)' },
+  feature: { amount: '0.1', currency: 'USD', description: 'Feature Listing (30 days)' },
 };
 
 // Setup PayPal Environment

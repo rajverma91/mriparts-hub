@@ -1,6 +1,6 @@
 const FAQ = [
   ['How do I list equipment for sale?', 'Register as a seller, verify your email, then go to Dashboard → + New Listing.'],
-  ['Is it free?', 'Yes — listing equipment is free. Optional featured placement costs $49 per 30 days.'],
+  ['Is it free?', 'Yes — listing equipment is free. Optional featured placement costs $0.1 per 30 days.'],
   ['How are payments handled?', 'Featured listings are paid via Stripe. Direct sales between buyers and sellers are arranged privately.'],
   ['How do I contact a seller?', 'Open any listing and use the inquiry form on the detail page. Sellers receive an email and can reply from their dashboard.'],
   ['How do I verify my account?', 'We send a verification email when you register. Click the link to confirm.'],
