@@ -105,7 +105,7 @@ export default function DocumentationPage() {
         </p>
         <ol style={{ paddingLeft: 20, color: '#374151', lineHeight: 2 }}>
           <li>Go to your dashboard and click <b>Edit</b> on any active listing.</li>
-          <li>Click the gold <b>"Feature for $49"</b> button at the top.</li>
+          <li>Click the gold <b>"Feature for $1"</b> button at the top.</li>
           <li>You'll be redirected to Stripe's secure checkout page.</li>
           <li>Enter your card details and pay.</li>
           <li>Your listing is instantly upgraded for 30 days.</li>
@@ -120,7 +120,7 @@ export default function DocumentationPage() {
 
         <div style={{ marginBottom: 20 }}>
           <h4 style={{ fontWeight: 700, marginBottom: 4 }}>How much does it cost?</h4>
-          <p style={{ color: '#6b7280', lineHeight: 1.6 }}>Listing equipment is completely free. You only pay if you choose to "Feature" a listing ($49 for 30 days).</p>
+          <p style={{ color: '#6b7280', lineHeight: 1.6 }}>Listing equipment is completely free. You only pay if you choose to "Feature" a listing ($1 for 30 days).</p>
         </div>
 
         <div style={{ marginBottom: 20 }}>

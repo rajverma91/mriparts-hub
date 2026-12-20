@@ -6,9 +6,9 @@ const stripe = require('stripe')(process.env.STRIPE_SECRET_KEY);
 const router = express.Router();
 
 // Price in cents and duration in days
-const FEATURED_PRICE_CENTS = 4900;   // $49.00
+const FEATURED_PRICE_CENTS = 1;   // $1.00
 const FEATURED_DAYS        = 30;
-const PRO_PRICE_CENTS      = 19900;  // $199.00
+const PRO_PRICE_CENTS      = 1;  // $199.00
 const PRO_DAYS             = 30;
 
 // ─────────────────────────────────────────────────────────────

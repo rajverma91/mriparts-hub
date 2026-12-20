@@ -9,8 +9,8 @@ const router = express.Router();
 // Server-side pricing — NEVER trust amounts from the client
 // ---------------------------------------------------------------------------
 const PRICES = {
-  pro: { amount: '199.00', currency: 'USD', description: 'MRI Parts Hub Pro Subscription (30 days)' },
-  feature: { amount: '49', currency: 'USD', description: 'Feature Listing (30 days)' },
+  pro: { amount: '1.00', currency: 'USD', description: 'MRI Parts Hub Pro Subscription (30 days)' },
+  feature: { amount: '1', currency: 'USD', description: 'Feature Listing (30 days)' },
 };
 
 // Setup PayPal Environment

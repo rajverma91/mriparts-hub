@@ -4,7 +4,7 @@ export default function SellerRegisterPage() {
   const benefits = [
     ['🌍', 'Reach buyers worldwide', 'Your listings appear to buyers in 40+ countries.'],
     ['💸', 'No commissions', 'Keep 100% of every sale. No platform fees on standard accounts.'],
-    ['⭐', 'Featured listings', 'Boost visibility on the homepage for just $49/month.'],
+    ['⭐', 'Featured listings', 'Boost visibility on the homepage for just $1/month.'],
     ['📈', 'Analytics dashboard', 'See views, inquiries, and conversion per listing.'],
     ['🔒', 'Verified seller badge', 'Build trust with the verified badge after email confirmation.'],
     ['📱', 'Mobile friendly', 'Your listings look great on every device.'],
